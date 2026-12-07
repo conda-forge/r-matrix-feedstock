@@ -1,15 +1,15 @@
-{% set version = "1.7-6" %}
+{% set version = "1.7-7" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
   name: r-matrix
-  version: "{{ version|replace("-", "_") }}"
+  version: {{ version|replace("-", "_") }}
 
 source:
   url:
     - {{ cran_mirror }}/src/contrib/Matrix_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/Matrix/Matrix_{{ version }}.tar.gz
-  sha256: 694239dbe47e659d6d39a49af95157f46bd94977c283df00c4e8a016601cf143
+  sha256: 0465d0fa85cd2af82837830a09571264db8f8bf58dd59e6303843dca912e2b42
 
 build:
   number: 0
